@@ -1,0 +1,12 @@
+f123dc6aedecbb60ca6f474b87877e581ce89a554781dda051641996062a3431  ./.agents/skills/differential-state-snapshot-audit/SKILL.md
+8baa30ea2a8ad77b86ee6ea3443030bbdefeaf8b1f30e0928f79e51ef49e6b6a  ./.agents/skills/differential-state-snapshot-audit/references/schema.md
+1ec6890c026bcdbc109a7beabb255f5182299803d4cf5529d32c2ada21cc2a83  ./.agents/skills/differential-state-snapshot-audit/scripts/audit.py
+df63a8bc12ddbda0c283b79bd6220f2fe65a2b2fd28fe340fdff8267cebc2830  ./README.md
+af71d078faa6d96e2c9dc15f6917f4a221b851dc56fb4676eb54f68cdb8ba466  ./evidence/independent_oracle.py
+e0a7f946d7e9e837f5a56ece0200b47624522e7fac10fd07936986f6a79a3680  ./evidence/independent_summary.json
+0967b859c78cc561ffa2c9712f909858642c1c1dda2c606f9935e35d230fcb33  ./evidence/native-tests.txt
+db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0  ./evidence/validator.txt
+d4b76575afc143adda18f7d6b28ee84dd5cd0e234af2a1b6901a02d946ced888  ./examples/fail.json
+ffd8c40f122135bb177539e6ae60af70af8008427df7fbec431295f423ff445a  ./examples/pass.json
+50a1c9232df0c688b35d5fe61bb62825dcd4c3702dc39e51ece4e6cf1ac802bd  ./examples/review.json
+c0b6d75e391d4738ea8f71b5bf847382da565faa9274ecd82c28d2c9f219d7ba  ./tests/test_audit.py

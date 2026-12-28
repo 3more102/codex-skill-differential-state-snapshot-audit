@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "before": {
+    "x": 1,
+    "stable": true
+  },
+  "after": {
+    "x": 2,
+    "stable": true
+  },
+  "allowed_changed_fields": [
+    "x"
+  ],
+  "required_changed_fields": [
+    "x"
+  ],
+  "invariant_fields": [
+    "stable"
+  ],
+  "claims": {
+    "added_fields": [],
+    "removed_fields": [],
+    "modified_fields": [
+      "x"
+    ],
+    "unchanged_fields": [
+      "stable"
+    ],
+    "changed_fields": [
+      "x"
+    ]
+  }
+}
